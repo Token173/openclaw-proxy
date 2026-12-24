@@ -90,6 +90,6 @@ OpenAI 这一侧必须带 `/v1`，这是两套协议最容易搞混的地方。
 
 - 文档站：https://docs.token173.net
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
-- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - Hermes 配置：[hermes-API](https://github.com/Token173/hermes-API)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
