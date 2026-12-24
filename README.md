@@ -2,12 +2,12 @@
 
 OpenClaw 是一个可在本地跑的 Agent 客户端，默认对接官方 Anthropic / OpenAI 端点。国内直接跑会遇到两个问题：连不上，以及额度在官方后台管不了。
 
-Token173（https://token173.net）提供国内入口，Anthropic 和 OpenAI 两套协议都支持。下面是把 OpenClaw 上游换成中转的完整配置，实测可用。
+Token173（<https://token173.net>）提供国内入口，Anthropic 和 OpenAI 两套协议都支持。下面是把 OpenClaw 上游换成中转的完整配置，实测可用。
 
 ## 前置条件
 
 - OpenClaw 已安装，能正常启动
-- 一个令牌：登录 https://token173.net 后台，令牌页新建，复制 `sk-` 开头的字符串
+- 一个令牌：登录 <https://token173.net> 后台，令牌页新建，复制 `sk-` 开头的字符串
 - 本机可访问 `https://token173.net`
 
 ## 换 Anthropic 上游（推荐，能用 claude-opus-5-6）
@@ -88,7 +88,7 @@ OpenAI 这一侧必须带 `/v1`，这是两套协议最容易搞混的地方。
 
 ## 相关
 
-- 文档站：https://docs.token173.net
+- 文档站：<https://docs.token173.net>
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
 - Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - Hermes 配置：[hermes-API](https://github.com/Token173/hermes-API)
