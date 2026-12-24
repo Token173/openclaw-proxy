@@ -10,7 +10,7 @@ Token173（https://token173.net）提供国内入口，Anthropic 和 OpenAI 两�
 - 一个令牌：登录 https://token173.net 后台，令牌页新建，复制 `sk-` 开头的字符串
 - 本机可访问 `https://token173.net`
 
-## 换 Anthropic 上游（推荐，能用 claude-opus-5-5）
+## 换 Anthropic 上游（推荐，能用 claude-opus-5-6）
 
 ```bash
 export ANTHROPIC_BASE_URL="https://token173.net"
@@ -24,7 +24,7 @@ export ANTHROPIC_API_KEY="sk-你的令牌"
   "anthropic": {
     "baseUrl": "https://token173.net",
     "apiKey": "sk-你的令牌",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-6"
   }
 }
 ```
@@ -52,8 +52,8 @@ OpenAI 这一侧必须带 `/v1`，这是两套协议最容易搞混的地方。
 
 | 协议 | 模型 ID |
 |---|---|
-| Anthropic | `claude-opus-5-5`、`claude-sonnet-5-5`、`claude-haiku-5-5`、`claude-fable-5-2`、`claude-fable-5`、`claude-fable-5-1` |
-| OpenAI | `gpt-6-astra`、`gpt-6.1-sol`、`gpt-6.1-terra`、`gpt-5.6-sol` |
+| Anthropic | `claude-opus-5-6`、`claude-sonnet-5-6`、`claude-opus-5-5`、`claude-sonnet-5-5`、`claude-haiku-5-5`、`claude-fable-5-2`、`claude-fable-5`、`claude-fable-5-1` |
+| OpenAI | `gpt-6.3-astra`、`gpt-6.2-astra`、`gpt-6.2-sol`、`gpt-6.1-sol`、`gpt-6.1-terra`、`gpt-5.6-sol` |
 | 图像 | `gpt-image-2.6-flare`、`gpt-image-2.6-sunburst`、`gpt-image-2` |
 
 同一份配置里可以只留一套，也可以两套都配，用哪个看任务。
@@ -90,5 +90,6 @@ OpenAI 这一侧必须带 `/v1`，这是两套协议最容易搞混的地方。
 
 - 文档站：https://docs.token173.net
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
 - Hermes 配置：[hermes-API](https://github.com/Token173/hermes-API)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
